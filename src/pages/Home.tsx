@@ -58,7 +58,11 @@ const Home = () => {
   return (
     <div>
       <div className="mb-8">
-        <h1 className="text-3xl font-bold text-gray-800 mb-4">Товары</h1>
+        <header className="catalog-masthead">
+          <p>Онлайн-магазин / Каталог</p>
+          <h1>Товары</h1>
+          <div>Выберите категорию или отсортируйте товары, чтобы найти нужное.</div>
+        </header>
         <p className="mb-4 text-gray-600">Демонстрационный каталог. Товары и цены учебные; реальные покупки не выполняются.</p>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
           <select
