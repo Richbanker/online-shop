@@ -18,4 +18,14 @@
   .btn-secondary {
     @apply bg-gray-200 text-gray-800 hover:bg-gray-300;
   }
-} 
+}
+/* Warm paper and an ink-first catalog. */
+body { background: #f6f3eb; }
+.catalog-masthead { color: #fffaf0; background: #183527; border-radius: 4px; padding: clamp(20px, 5vw, 48px); margin-bottom: 20px; }
+.catalog-masthead p { color: #d7edcf; font-size: .78rem; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
+.catalog-masthead h1 { font-family: Georgia, serif; font-size: clamp(40px, 7vw, 74px); line-height: 1.06; margin: .15em 0; }
+.catalog-masthead div { max-width: 52ch; color: #e4efdf; }
+.catalog-product { height: 100%; border: 1px solid #d8d9cb; border-radius: 10px; }
+.catalog-product > a > div:first-child { background: #f0eee3; }
+.catalog-product:hover, .catalog-product:focus-within { border-color: #527255; }
+.catalog-product :is(a,button):focus-visible { outline: 2px solid #31663d; outline-offset: -3px; }

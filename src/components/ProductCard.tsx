@@ -27,8 +27,7 @@ const ProductCard = ({ product }: ProductCardProps) => {
     <motion.div
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
-      whileHover={{ scale: 1.05 }}
-      className="bg-white rounded-lg shadow-md overflow-hidden flex flex-col"
+      className="catalog-product bg-white overflow-hidden flex flex-col"
     >
       <Link to={`/products/${product.id}`} className="flex-grow">
         <div className="relative h-48">
