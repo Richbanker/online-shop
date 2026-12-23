@@ -34,6 +34,8 @@ const ProductCard = ({ product }: ProductCardProps) => {
           <img
             src={product.image}
             alt={product.title}
+            loading="lazy"
+            decoding="async"
             className="w-full h-full object-contain p-4"
           />
         </div>
